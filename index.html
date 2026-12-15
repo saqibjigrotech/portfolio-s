@@ -604,7 +604,8 @@
                 <h3>Frontend</h3>
                 <div class="chips">
                     <span>React.js</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Tailwind
-                        CSS</span><span>Bootstrap</span><span>Material UI</span></div>
+                        CSS</span><span>Bootstrap</span><span>Material UI</span>
+                </div>
             </div>
             <div class="box">
                 <h3>Backend</h3>
@@ -802,59 +803,6 @@
         addEventListener("keydown", e => { if (e.key == "Escape") menu(false) });
         if (window.IntersectionObserver) { const L = [...lk.querySelectorAll("a")], so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) L.forEach(a => a.toggleAttribute("aria-current", a.getAttribute("href") == "#" + e.target.id)) }), { rootMargin: "-30% 0px -60% 0px" });["about", "skills", "experience", "projects", "contact"].forEach(i => { const t = document.getElementById(i); t && so.observe(t) }) }
     </script>
-</body>
-
-</html>
-
-</div>
-
-<h2>Education and certifications</h2>
-<div class="grid">
-    <div class="box">
-        <h3>B.Tech, Computer Science</h3>
-        <p>Jaipur National University, 2015 to 2019</p>
-    </div>
-    <div class="box">
-        <h3>Certifications</h3>
-        <p>Pega CSA and CSSA 8.7<br>ServiceNow CSA</p>
-    </div>
-</div>
-
-<h2 id="contact">Get in touch</h2>
-<div class="center">
-    <p>Have a project or an opportunity? Let’s talk.</p>
-    <a class="btn main" href="mailto:Ikhlasmohdsaqib4808@gmail.com">Email me</a><a class="btn"
-        href="tel:+917822073599">+91 78220 73599</a><a class="btn" href="https://linkedin.com/in/ikhlas-mohd-saqib"
-        target="_blank" rel="noopener">LinkedIn</a>
-</div>
-<div class="box msg">
-    <h3>Send a message</h3>
-    <input id="mn" placeholder="Your name" aria-label="Your name">
-    <textarea id="mt" rows="4" placeholder="Your message" aria-label="Your message"></textarea>
-    <a class="btn main" id="se" href="mailto:Ikhlasmohdsaqib4808@gmail.com">Send by email</a>
-    <a class="btn" id="sw" href="https://wa.me/917822073599" target="_blank" rel="noopener">Send on WhatsApp</a>
-</div>
-</main>
-<script>
-    const mn = document.getElementById("mn"), mt = document.getElementById("mt");
-    [mn, mt].forEach(f => f.oninput = () => { const m = encodeURIComponent(mt.value + (mn.value ? "\n\nFrom: " + mn.value : "")); document.getElementById("se").href = "mailto:Ikhlasmohdsaqib4808@gmail.com?subject=Portfolio%20enquiry&body=" + m; document.getElementById("sw").href = "https://wa.me/917822073599?text=" + m });
-    if (!matchMedia("(prefers-reduced-motion:reduce)").matches) {
-        const L = document.getElementById("load"), bar = document.querySelector("#bar i"), pc = document.getElementById("pc"); L.hidden = false; let p = 0;
-        const t = setInterval(() => { p += 4; bar.style.width = p + "%"; pc.textContent = p + "%"; if (p >= 100) { clearInterval(t); L.style.opacity = 0; setTimeout(() => L.remove(), 400) } }, 45);
-        const roles = ["MERN Stack Developer", "React.js Developer", "Node.js API Builder"], el = document.getElementById("ty"); let r = 0, n = roles[0].length, d = -1;
-        (function type() { n += d; el.textContent = roles[r].slice(0, n); let w = d > 0 ? 80 : 40; if (n >= roles[r].length) { d = -1; w = 1500 } else if (n <= 0) { d = 1; r = (r + 1) % roles.length } setTimeout(type, w) })();
-        if (window.IntersectionObserver) { const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("on"); o.unobserve(e.target) } })); document.querySelectorAll("h2,.box").forEach(e => { e.classList.add("rv"); o.observe(e) }) }
-    }
-    const C = document.getElementById("net"), x = C.getContext("2d"); let P = [];
-    function size() { C.width = innerWidth; C.height = innerHeight; P = Array.from({ length: innerWidth < 700 ? 30 : 65 }, () => ({ x: Math.random() * C.width, y: Math.random() * C.height, u: Math.random() - .5, v: Math.random() - .5 })) }
-    function draw() { x.clearRect(0, 0, C.width, C.height); P.forEach((p, i) => { p.x = (p.x + p.u * .5 + C.width) % C.width; p.y = (p.y + p.v * .5 + C.height) % C.height; x.fillStyle = "#00f0ff"; x.fillRect(p.x, p.y, 2, 2); P.slice(i + 1).forEach(q => { const d = Math.hypot(p.x - q.x, p.y - q.y); if (d < 120) { x.strokeStyle = `rgba(177,76,255,${1 - d / 120})`; x.beginPath(); x.moveTo(p.x, p.y); x.lineTo(q.x, q.y); x.stroke() } }) }); if (!matchMedia("(prefers-reduced-motion:reduce)").matches) requestAnimationFrame(draw) }
-    size(); draw(); addEventListener("resize", size);
-    const mb = document.getElementById("mb"), lk = document.getElementById("links");
-    function menu(o) { lk.classList.toggle("open", o); mb.setAttribute("aria-expanded", o); mb.setAttribute("aria-label", o ? "Close menu" : "Open menu"); mb.innerHTML = o ? "&#10005;" : "&#9776;" }
-    mb.onclick = () => menu(!lk.classList.contains("open")); lk.onclick = e => { if (e.target.tagName == "A") menu(false) };
-    addEventListener("keydown", e => { if (e.key == "Escape") menu(false) });
-    if (window.IntersectionObserver) { const L = [...lk.querySelectorAll("a")], so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) L.forEach(a => a.toggleAttribute("aria-current", a.getAttribute("href") == "#" + e.target.id)) }), { rootMargin: "-30% 0px -60% 0px" });["about", "skills", "experience", "projects", "contact"].forEach(i => { const t = document.getElementById(i); t && so.observe(t) }) }
-</script>
 </body>
 
 </html>
